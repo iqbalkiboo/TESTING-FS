@@ -1,0 +1,66 @@
+# ===================== #
+# General
+# ===================== #
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.env
+.env.*       # semua file env (mis. .env.local, .env.development)
+!.env.example # tapi tetap commit contoh env
+
+# ===================== #
+# Node / NPM
+# ===================== #
+node_modules/
+dist/
+build/
+.cache/
+.tmp/
+coverage/
+.nyc_output/
+package-lock.json
+pnpm-lock.yaml
+yarn.lock
+
+# ===================== #
+# NestJS Backend
+# ===================== #
+backend/node_modules/
+backend/dist/
+backend/.env
+backend/*.local
+backend/coverage/
+
+# ===================== #
+# NextJS Frontend
+# ===================== #
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env
+frontend/coverage/
+frontend/.vercel/
+
+# ===================== #
+# Docker
+# ===================== #
+docker-data/
+*.pid
+*.seed
+*.swp
+
+# ===================== #
+# OS / Editor
+# ===================== #
+.idea/
+.vscode/
+*.sw?
+*.swo
+*.bak
+*.tmp
+*.log
+*.pid
